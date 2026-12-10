@@ -1,8 +1,12 @@
 # Hi there! 👋 I'm Dan Westlet B. Caballero
 
+<p align="center">
+  <img src="1X1_PICTURE.jpeg" alt="Dan Westlet B. Caballero - 1x1 picture" width="200" />
+</p>
+
 ### 💻 About Me
 
-I am Dan Westlet B. Caballero, a Computer Science student with an interest in programming, database management, and technology. I enjoy exploring new concepts, solving problems through logical thinking, and developing solutions that are both practical and efficient. As I continue my journey in Computer Science, I am eager to expand my knowledge, improve my technical skills, and gain experience in different areas of software development.
+I am Dan Westlet B. Caballero, a Computer Science student with an interest in programming, database management, and technology. I enjoy exploring new concepts, solving problems through logical thinking, and improving my skills through hands-on projects.
 
 ### 🎓 Education
 
